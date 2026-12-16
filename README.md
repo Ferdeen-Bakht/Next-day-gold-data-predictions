@@ -15,6 +15,10 @@ This repository combines historical gold market data with modern forecasting app
 
 The project is designed for research, experimentation, and practical forecasting workflows in the commodity markets.
 
+## Dataset
+
+download using https://www.investing.com/currencies/xau-usd-historical-data
+
 ## Why this project?
 
 Gold is a highly liquid and volatile asset, and forecasting its next-day movement is a classic time-series problem. This project explores whether a blend of classical machine learning, deep learning, and ensemble strategies can provide useful directional and price-level predictions.
